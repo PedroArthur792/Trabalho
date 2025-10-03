@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendamento de consulta</title>
+  <link rel="stylesheet" href="./../css/style.css">
+</head>
+
+<body>
+   <div id="header-container"> </div>
+  <h1>Marcar consulta medica</h1>
+
+  <div id="cadastro-container"> 
+
+
+    <label for="NomedoPaciente"> Nome do paciente: </label>
+    <input type="text" id="NomedoPaciente">
+    <br>
+    <label for="Especialidade">Especialidade:</label>
+    <input type="text" id="Especialidade">
+    <br>
+    
+     <label for="dataConsulta">Data:</label>
+     <input type="date" id="dataConsulta">
+    <button id="btnEnviar"> Cadastrar </button>
+
+
+  </div>
+  <script type="module" src="./../js/index.js"></script>
+
+<script>
+async function carregarHeader() {
+            const response = await fetch('./../componentes/header.html');
+            const headerHTML = await response.text();
+            document.getElementById('header-container').innerHTML = headerHTML;
+        }
+        carregarHeader();
+        </script>
+
+
+</body>
+
+</html>

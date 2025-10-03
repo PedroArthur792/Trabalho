@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todas as consultas</title>
+    <link rel="stylesheet" href="./../css/style.css">
+</head>
+<body>
+    <div id="header-container"> </div>
+
+   
+    </div><div id="listagem-conainer"> 
+        <h2> Listar Funcionarios </h2>
+        <div id="listar-Pacientes"> 
+            <p> Carregando consulta...</p>
+        </div>
+
+    <div id="formularioedicao" style="display: none;"> 
+        <h2> Editar consulta</h2>
+        <label for="editar-nome"> consulta: </label>
+        <input type="text" id="editarnome"> 
+        <br> <br>
+        <label for="editaEspecialidade"> Especialidade: </label>
+<input type="text" id="editarEspecialidade">
+<label for="editar-data">Data:</label>
+<input type="date" id="editarData">
+        <br> <br>
+        <input type="hidden" id="editarid">
+
+        <button id="btnSalvarEdicao"> Salvar Alterações </button>
+        <button id="btnCancelarEdicao"> Cancelar </button>
+    </div>
+    <script src="./../js/BancoConsultas.js" type="module"> </script>
+    <script> 
+        async function carregarHeader() {
+            const response = await fetch('./../componentes/header.html');
+            const headerHTML = await response.text();
+            document.getElementById('header-container').innerHTML = headerHTML;
+        }
+        carregarHeader();
+    </script> 
+</body>
+</html>
